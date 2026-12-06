@@ -1,25 +1,25 @@
 class Ccs < Formula
   desc "A TUI and CLI tool for searching and browsing Claude Code and Claude Desktop session history"
   homepage "https://github.com/materkey/ccfullsearch"
-  version "0.18.1"
+  version "0.19.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/materkey/ccfullsearch/releases/download/v0.18.1/ccfullsearch-aarch64-apple-darwin.tar.gz"
-      sha256 "cac409173f547d4ad68de6b292dbc69a698acde40c84d29a1dea779d6179ad04"
+      url "https://github.com/materkey/ccfullsearch/releases/download/v0.19.0/ccfullsearch-aarch64-apple-darwin.tar.gz"
+      sha256 "ca009d8684b6020387f1d948dab7af8abf8ecd752870bb1fd6d3e95183100475"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/materkey/ccfullsearch/releases/download/v0.18.1/ccfullsearch-x86_64-apple-darwin.tar.gz"
-      sha256 "c9f24e1593c9d7017c2bcf0a44fb2bebad01aec0bf10f17fb1e7a5268138f1ac"
+      url "https://github.com/materkey/ccfullsearch/releases/download/v0.19.0/ccfullsearch-x86_64-apple-darwin.tar.gz"
+      sha256 "df3cbbd81ac001347ebbce9704b09ebdfcc359b818e7452e68ccb626b04c1029"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/materkey/ccfullsearch/releases/download/v0.18.1/ccfullsearch-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e2f9556b575dd1d3fe3001bb8060012e1bd00c89aee621288ac21237db12db42"
+      url "https://github.com/materkey/ccfullsearch/releases/download/v0.19.0/ccfullsearch-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7007a376bbf006702f0aa4f93520b035f7afdfac10273a7eaec5527d18f5eafe"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/materkey/ccfullsearch/releases/download/v0.18.1/ccfullsearch-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "323a1d58414fb7a0b5c540d9614e0781aa5c77bad3d0301d009dc5eb8e7ca8d2"
+      url "https://github.com/materkey/ccfullsearch/releases/download/v0.19.0/ccfullsearch-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d246b0285fdb37bcada68429ba680f95ec35f64f75c4b96cd294f1ef931e6337"
     end
   end
   license "MIT"
